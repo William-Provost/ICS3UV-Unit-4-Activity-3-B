@@ -6,31 +6,31 @@
  */
 
 // constants and variables
-const temperature: number[] = new Array(5);
+const temperature4: number[] = new Array(5);
 
 // get five temperatures from user
 for (let counter = 0; counter < 5; counter++) {
   const userInput = prompt(`Enter temperature ${counter + 1}:`);
-  const oneTemperature = parseFloat(userInput || "0");
-  temperature[counter] = oneTemperature;
+  const oneTemperature4 = parseFloat(userInput || "0");
+  temperature4[counter] = oneTemperature4;
 }
 
 // calculate sum using a for loop
-let sum = 0;
-for (let counter = 0; counter < temperature.length; counter++) {
-  sum += temperature[counter];
+let sum4 = 0;
+for (let counter = 0; counter < temperature4.length; counter++) {
+  sum4 += temperature4[counter];
 }
 
 // calculate average to two decimal places
-const average = (sum / temperature.length).toFixed(2);
+const average4 = (sum4 / temperature4.length).toFixed(2);
 
 // display all temperatures using a for loop
 console.log('\nThe temperatures are:');
-for (let counter = 0; counter < temperature.length; counter++) {
-  console.log(`Temperature ${counter + 1}: ${temperature[counter]}°C`);
+for (let counter = 0; counter < temperature4.length; counter++) {
+  console.log(`Temperature ${counter + 1}: ${temperature4[counter]}°C`);
 }
 
 // display the average
-console.log(`\nThe average temperature is: ${average}°C`);
+console.log(`\nThe average temperature is: ${average4}°C`);
 
 console.log("\nDone.");
